@@ -20,3 +20,6 @@
   <a href="mailto:mk6360363552@gmail.com"><img src="https://img.shields.io/badge/Gmail-0A101F?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>&nbsp;&nbsp;
   <a href="https://madankumar477.github.io/"><img src="https://img.shields.io/badge/Portfolio-madankumar477.github.io-0A101F?style=for-the-badge&logo=googlechrome&logoColor=10B981" alt="Portfolio" /></a>
 </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=madankumar477&label=Profile%20views&color=22D3EE&style=for-the-badge" alt="Profile views" />
+</p>
